@@ -1,0 +1,6 @@
+{
+  "name": "GoShip & Ride",
+  "description": "Ứng dụng giao hàng nhanh và gọi xe chở người thông minh, tích hợp bản đồ và ví điện tử thanh toán trực tuyến bảo mật.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
